@@ -35,18 +35,32 @@ void digit_sum() {
     (void)total;
 }
 
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
 extern "C" int mellow_quartz();
-extern "C" void vivid_fjord();
-extern "C" void gentle_cove();
-extern "C" void ivory_bridge();
+extern "C" void subtle_signal();
+extern "C" void frost_hollow();
 
 int main() {
     pick_max();
     xor_checksum();
     is_prime();
     digit_sum();
-    vivid_fjord();
-    gentle_cove();
-    ivory_bridge();
+    product_range();
+    alternate_sum();
+    subtle_signal();
+    frost_hollow();
     return mellow_quartz();
 }
