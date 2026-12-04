@@ -1,28 +1,11 @@
 #include <string>
 #include <vector>
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
 void xor_checksum() {
     int values[4] = {12, 7, 25, 40};
     int checksum = 0;
     for (int i = 0; i < 4; ++i) checksum ^= values[i];
     (void)checksum;
-}
-
-void is_prime() {
-    int n = 97;
-    bool prime = (n > 1);
-    for (int d = 2; d * d <= n; ++d) {
-        if (n % d == 0) { prime = false; break; }
-    }
-    (void)prime;
 }
 
 void digit_sum() {
@@ -50,17 +33,15 @@ void alternate_sum() {
 }
 
 extern "C" int mellow_quartz();
-extern "C" void subtle_signal();
-extern "C" void frost_hollow();
+extern "C" void placid_haven();
+extern "C" void sable_lantern();
 
 int main() {
-    pick_max();
     xor_checksum();
-    is_prime();
     digit_sum();
     product_range();
     alternate_sum();
-    subtle_signal();
-    frost_hollow();
+    placid_haven();
+    sable_lantern();
     return mellow_quartz();
 }
